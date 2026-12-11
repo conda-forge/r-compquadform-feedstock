@@ -3,7 +3,7 @@
 
 package:
   name: r-compquadform
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 84af2087bf7cd6dfb7aa9468fd88939267559f46c0dc7bea9d010314f42fa143
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
